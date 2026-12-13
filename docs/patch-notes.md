@@ -273,3 +273,4 @@
 - patch 42 — mjolnir beetle — shader lab
 - patch 43 — mjolnir beetle — shader lab
 - patch 44 — mjolnir beetle — shader lab
+- patch 45 — mjolnir beetle — shader lab
