@@ -630,3 +630,4 @@
 - patch 74 — mjolnir beetle — shader lab
 - patch 75 — mjolnir beetle — shader lab
 - patch 76 — mjolnir beetle — shader lab
+- patch 77 — mjolnir beetle — shader lab
