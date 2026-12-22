@@ -669,3 +669,4 @@
 - patch 33 — mjolnir beetle — shader lab
 - patch 34 — mjolnir beetle — shader lab
 - patch 35 — mjolnir beetle — shader lab
+- patch 36 — mjolnir beetle — shader lab
