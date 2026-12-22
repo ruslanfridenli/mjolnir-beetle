@@ -682,3 +682,4 @@
 - patch 46 — mjolnir beetle — shader lab
 - patch 47 — mjolnir beetle — shader lab
 - patch 48 — mjolnir beetle — shader lab
+- patch 52 — mjolnir beetle — shader lab
